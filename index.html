@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guida Completa allo Smaltimento RAEE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #2d6a4f;
+            --light-green: #d8f3dc;
+            --accent-orange: #ff9f1c;
+            --dark-grey: #333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: var(--dark-grey);
+            background-color: #f0f2f0;
+        }
+
+        header {
+            background: linear-gradient(rgba(45, 106, 79, 0.9), rgba(45, 106, 79, 0.9)), 
+                        url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background: #1b4332;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        h2 { 
+            color: var(--primary-green); 
+            border-bottom: 2px solid var(--light-green);
+            padding-bottom: 10px;
+            margin-top: 3rem;
+        }
+
+       .raee-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin: 2rem 0;
+        }
+
+        .raee-badge {
+            background: var(--white);
+            color: var(--primary-green);
+            padding: 25px 15px;
+            text-align: center;
+            border-radius: 12px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            border: 2px solid var(--light-green);
+            transition: all 0.3s ease;
+        }
+
+        .raee-badge:hover {
+            background: var(--primary-green);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .raee-badge i {
+            display: block;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .raee-badge span {
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        /* Card Style migliorato */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-green);
+            transition: transform 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .highlight {
+            background-color: var(--light-green);
+            padding: 1.5rem;
+            border-left: 5px solid var(--primary-green);
+            margin: 1rem 0;
+            border-radius: 0 10px 10px 0;
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        .faq summary {
+            font-weight: bold;
+            color: var(--primary-green);
+            outline: none;
+        }
+
+        footer {
+            background: var(--dark-grey);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            margin-top: 4rem;
+        }
+
+        .icon { font-size: 2.5rem; margin-bottom: 1rem; display: block;}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Un Futuro senza Rifiuti Elettronici</h1>
+    <p>Scopri come trasformare il tuo vecchio PC in una nuova risorsa</p>
+</header>
+
+<nav>
+    <a href="#cosa-sono">Cosa sono</a>
+    <a href="#categorie">Classificazione</a>
+    <a href="#come-smaltire">Come smaltire</a>
+    <a href="#ciclo">Ciclo del Riciclo</a>
+    <a href="#faq">FAQ</a>
+</nav>
+
+<div class="container">
+    
+    <section id="cosa-sono">
+        <h2>Perché i RAEE non sono comuni rifiuti?</h2>
+        <p>Ogni anno in Italia vengono prodotte tonnellate di rifiuti elettronici. Al loro interno si nascondono <strong>tesori preziosi</strong> (oro, argento, rame) ma anche <strong>veleni pericolosi</strong> (mercurio, piombo, gas serra). Smaltirli correttamente significa proteggere la tua salute e l'ambiente.</p>
+    </section>
+
+<section id="categorie">
+        <h2>Le 5 Categorie del Riciclo</h2>
+        <p>Identifica il contenitore giusto per il tuo dispositivo:</p>
+        <div class="raee-grid">
+            <div class="raee-badge">
+                <i class="fa-solid fa-snowflake"></i>
+                <span>R1</span>
+                <small>Freddo e Clima (Frigo, Condizionatori)</small>
+            </div>
+            <div class="raee-badge">
+                <i class="fa-solid fa-shirt"></i>
+                <span>R2</span>
+                <small>Grandi Bianchi (Lavatrici, Lavastoviglie)</small>
+            </div>
+            <div class="raee-badge">
+                <i class="fa-solid fa-tv"></i>
+                <span>R3</span>
+                <small>TV e Monitor (Schermi, Laptop)</small>
+            </div>
+            <div class="raee-badge">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <span>R4</span>
+                <small>Piccoli Apparecchi (Smartphone, Tablet)</small>
+            </div>
+            <div class="raee-badge">
+                <i class="fa-solid fa-lightbulb"></i>
+                <span>R5</span>
+                <small>Sorgenti Luminose (Lampade a LED)</small>
+            </div>
+        </div>
+    </section>
+
+    <section id="come-smaltire">
+        <h2>Opzioni di Smaltimento</h2>
+        <div class="card-container">
+            <div class="card">
+              
+                <span class="icon">🏠</span>
+                <h3>Eco-Isole</h3>
+                <p>Centri di raccolta comunali dove puoi portare i tuoi rifiuti gratuitamente. Cerca quello più vicino a te sul sito del tuo comune.</p>
+            </div>
+            <div class="card">
+                                <span class="icon">🛒</span>
+                <h3>Ritiro in Negozio</h3>
+                <p>Usa il ritiro <strong>1 contro 1</strong> quando compri un nuovo prodotto, o il <strong>1 contro 0</strong> per i piccoli oggetti (sotto i 25cm) nei grandi store.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ciclo">
+        <h2>Cosa succede dopo la consegna?</h2>
+        <div class="highlight">
+            <ol>
+                <li><strong>Messa in sicurezza:</strong> Vengono rimosse batterie, toner e sostanze tossiche.</li>
+                <li><strong>Frantumazione:</strong> I macchinari riducono gli apparecchi in piccoli pezzi.</li>
+                <li><strong>Separazione:</strong> Tramite magneti e getti d'aria si dividono plastica, ferro, alluminio e metalli preziosi.</li>
+                <li><strong>Nuova Vita:</strong> I materiali ottenuti vengono venduti alle industrie per creare nuovi prodotti.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="falsi-miti">
+        <h2>Falsi Miti sui RAEE</h2>
+        <p>❌ <strong>"Posso buttare le pile nel sacco nero tanto sono piccole"</strong><br>
+        Falso! Una singola pila può inquinare migliaia di litri d'acqua se finisce in discarica.</p>
+        <p>❌ <strong>"Il negoziante mi fa pagare per il ritiro dell'usato"</strong><br>
+        Falso! Il ritiro 1 contro 1 è un servizio gratuito già pagato con l'acquisto del nuovo.</p>
+    </section>
+
+    <section id="faq">
+        <h2>Domande Frequenti (FAQ)</h2>
+        <details class="faq">
+            <summary>I cavi elettrici sono RAEE?</summary>
+            <p>Sì, tutti i cavi di alimentazione, prolunghe e caricatori sono considerati RAEE e vanno smaltiti nella categoria R4.</p>
+        </details>
+        <details class="faq">
+            <summary>Come si gestiscono i RAEE aziendali?</summary>
+            <p>Le aziende che dismettono apparecchiature devono seguire procedure specifiche, affidandosi a operatori autorizzati per il trasporto e il trattamento, garantendo la tracciabilità del rifiuto. </p>
+        </details>
+        <details class="faq">
+            <summary>Dove butto le lampadine a incandescenza?</summary>
+            <p>Attenzione: le vecchie lampadine a incandescenza (non LED o neon) vanno nel <strong>secco indifferenziato</strong>, non sono RAEE.</p>
+        </details>
+    </section>
+
+</div>
+
+<footer>
+    <p><strong>🌍 Proteggi il pianeta, ricicla la tua tecnologia.</strong></p>
+    <p>&copy; 2026 Guida Green RAEE Italia | Versione 2.0</p>
+</footer>
+
+</body>
+</html>
